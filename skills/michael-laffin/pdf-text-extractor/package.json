@@ -17,7 +17,7 @@
   "author": "Vernox",
   "license": "MIT",
   "dependencies": {
-    "pdfjs-dist": "^3.11.174"
+    "pdfjs-dist": "^6.5.438"
   },
   "engines": {
     "node": ">=14.0.0"
