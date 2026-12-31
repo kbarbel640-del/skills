@@ -13,7 +13,7 @@
   "dependencies": {
     "commander": "^12.1.0",
     "fs-extra": "^11.2.0",
-    "glob": "^10.4.0",
+    "glob": "^15.0.14",
     "openai": "^4.52.0",
     "ora": "^5.4.1"
   },
